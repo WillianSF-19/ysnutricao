@@ -1,0 +1,43 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editores e configurações locais
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependências opcionais de ferramentas
+node_modules/
+
+# Caches e relatórios temporários
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+html-validate-report.*
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
